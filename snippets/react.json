@@ -1,0 +1,42 @@
+{
+    "React Component": {
+        "prefix": "rfc",
+        "body": [
+            "interface ${1:Props} {",
+            "    ${2}",
+            "}",
+            "",
+            "export function ${3:Component}({ ${4} }: ${1:Props}) {",
+            "    return (",
+            "        <div>",
+            "            ${0}",
+            "        </div>",
+            "    );",
+            "}"
+        ],
+        "description": "React function component with TypeScript props"
+    },
+    "useState": {
+        "prefix": "ust",
+        "body": ["const [${1:value}, set${2:Value}] = useState(${3});"],
+        "description": "React useState"
+    },
+    "useEffect": {
+        "prefix": "uef",
+        "body": [
+            "useEffect(() => {",
+            "    ${1}",
+            "}, [${2}]);"
+        ],
+        "description": "React useEffect"
+    },
+    "Arrow Function": {
+        "prefix": "af",
+        "body": [
+            "const ${1:name} = (${2}) => {",
+            "    ${0}",
+            "};"
+        ],
+        "description": "Arrow function"
+    }
+}

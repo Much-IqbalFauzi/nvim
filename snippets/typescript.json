@@ -1,0 +1,36 @@
+{
+    "Console Log": {
+        "prefix": "clg",
+        "body": ["console.log('${1:value}:', ${1:value});"],
+        "description": "Log a variable"
+    },
+    "Async Function": {
+        "prefix": "afn",
+        "body": [
+            "async function ${1:name}(${2}) {",
+            "    ${0}",
+            "}"
+        ],
+        "description": "Create an async function"
+    },
+    "TypeScript Interface": {
+        "prefix": "intf",
+        "body": [
+            "interface ${1:Name} {",
+            "    ${2:key}: ${3:string};",
+            "}"
+        ],
+        "description": "Create a TypeScript interface"
+    },
+    "Try Catch": {
+        "prefix": "tryc",
+        "body": [
+            "try {",
+            "    ${1}",
+            "} catch (error) {",
+            "    console.error(error);",
+            "}"
+        ],
+        "description": "Create try/catch block"
+    }
+}

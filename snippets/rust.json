@@ -1,0 +1,36 @@
+{
+  "Result main": {
+    "prefix": "mainr",
+    "body": [
+      "fn main() -> Result<(), ${1:Error}> {",
+      "  ${0}",
+      "  Ok(())",
+      "}"
+    ],
+    "description": "main returning Result"
+  },
+
+  "Match Result": {
+    "prefix": "matchr",
+    "body": [
+      "match ${1:value} {",
+      "  Ok(value) => {",
+      "    ${2}",
+      "  }",
+      "  Err(error) => {",
+      "    ${3}",
+      "  }",
+      "}"
+    ]
+  },
+
+  "Embedded task": {
+    "prefix": "etask",
+    "body": [
+      "#[embassy_executor::task]",
+      "async fn ${1:task_name}() {",
+      "  ${0}",
+      "}"
+    ]
+  }
+}
